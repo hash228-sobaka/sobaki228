@@ -1,0 +1,5 @@
+User-agent: *
+Allow: index.html
+Dissalow: *
+
+Sitemap:https://hash228-sobaka.github.io/sobaki228/sitemap.xml
